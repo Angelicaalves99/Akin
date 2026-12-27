@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "akinravenbppaddon",
+    "name": "Akin Raven B++ Addon",
+    "description": "Auxiliary visual addon for Minecraft 1.8.9.",
+    "version": "${version}",
+    "mcversion": "1.8.9",
+    "clientSideOnly": true
+  }
+]
